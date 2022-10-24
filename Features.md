@@ -43,7 +43,7 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 * All users can utilize the search bar or the filter selection menu to get/search by Business by type.
 
 
-# Bonus Features
+# Future Features
 
 ## Maps
 * Businesses will be able to show there location on Google Maps
