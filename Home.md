@@ -1,6 +1,6 @@
 Welcome to the Kelp wiki!
 
-Kelp is a clone of Yelp that is centered around publishing crowd-sourced reviews about businesses. Users can browse business to find what they are looking for along with reviewing those businesses they have visited. Users themselves if they have one also have option of manage their own businesses on the site. 
+Kelp is a clone of Yelp that is a crowd-sourced local business review and social networking site. Users can browse business to find what they are looking for along with reviewing those businesses they have visited. Users themselves if they have one also have option of manage their own businesses on the site. 
 
 Link to test out website: N/A
 
