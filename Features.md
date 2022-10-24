@@ -1,42 +1,43 @@
 # MVP Feature List
-Kelp, a crowd-sourced local business review and social networking site, where users can view and submit a review of business on the site. 
-
-## New account creation, login, log out, and guest/demo log in
+Kelp, a crowd-sourced local business review and social networking site, where users can view and submit reviews of businesses on the site. Users themselves if they have one also have option of manage their own businesses on the site. 
+ 
+## 1. New account creation, login, log out, and guest/demo log in
 
 * Users can sign up, log in, and log out.
-* Users can use a demo log-in to try the site.
-* Users can't use certain features without logging in (like creating Images and comments on Images).
-* Logged-in users are directed to their profile page which displays their Images.
-* Logged-out users are directed to a page displaying several Images.
+* Users can use a demo login to try the site.
+* Users can't use certain features without logging in (like creating a business and/or a review).
+* Logged in users are directed to their home feed where posts made by other users are shown.
+* Logged out users are directed to a splash page asking them to login again.
 
-# Full Features
+## 2. Hosting on Heroku
 
- ## Images
-* All users can get all Images from the splash Page.
-* Logged-in users can post Images.
-* Show the single image details.
-* Logged-in users can edit their own Images.
-* Logged-in users can delete their own Images.
+## 3. Businesses
+* All users can get all Business from the splash page.
+* Logged-in users can create Businesses.
+* Show a single Business's details on a page.
+* Logged-in users can edit their own Businesses.
+* Logged-in users can delete their own Businesses.
 
-## Comments
-* All users can get comments on image details.
-* Logged-in users can post comments.
-* Logged-in users can edit their own comments.
-* Logged-in users can delete their own comments.
-* All users can see how many total comments are on the image.
+## 4. Reviews
+* All users can get all Reviews for a Business on its details page.
+* Logged-in users can post Review.
+* Logged-in users can edit their own Reviews.
+* Logged-in users can delete their own Reviews.
+* All users can see how many total Reviews/Ratings are on a Business.
+
+## 5. Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
 
 
-# Half Features
-
-## Likes
-* Logged-in users can like the image.
-* Logged-in users can remove their own like on the image.
-* All users can see how many total likes are on the image.
-* Logged-in users can only like once on an image.
+# Bonus Features
 
 ## Search Bar
-* All users can utilize the search bar to get/search by Image title or username.
-* every time the user inputs letters it will update the images that they're searching for.
+* All users can utilize the search bar to get/search by Business title or username.
+* every time the user inputs letters it will update the Businesses that they're searching for.
 
 
 
