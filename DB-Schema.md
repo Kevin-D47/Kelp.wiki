@@ -1,1 +1,1 @@
-![Kelp-DB-Schema](https://user-images.githubusercontent.com/100639799/197636371-e8245125-5c9c-47a8-a148-1d0514032549.png)
+![Kelp-DB-Schema](https://user-images.githubusercontent.com/100639799/197636757-220f5ae4-6bc5-4f6e-90ac-fcc4aa701f71.png)
