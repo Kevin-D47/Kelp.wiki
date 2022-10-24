@@ -40,7 +40,7 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 * every time the user inputs letters it will update the Businesses that they're searching for.
 
 ## Filter by Type
-* All users can utilize the search bar or the filter selection menu to get/search by Business by type.
+* All users can utilize the search bar or the filter selection menu to get/search by Business type.
 
 
 # Future Features
