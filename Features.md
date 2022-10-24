@@ -39,9 +39,14 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 * All users can utilize the search bar to get/search by Business title or username.
 * every time the user inputs letters it will update the Businesses that they're searching for.
 
+## Filter by Type
+* All users can utilize the search bar or the filter selection menu to get/search by Business by type.
 
 
+# Bonus Features
 
+## Maps
+* Businesses will be able to show there location on Google Maps
 
-
-
+## Menu
+* Business will have a menu that showcases their food
