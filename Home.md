@@ -24,7 +24,7 @@ Link to test out website: N/A
 ## How to run Locally
 
 
-# Environment Info
+## Environment Info
 
 
 ## Features To Add
