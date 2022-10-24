@@ -46,7 +46,7 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 # Future Features
 
 ## Maps
-* Businesses will be able to show there location on Google Maps
+* Businesses will be able to show their location on Google Maps
 
 ## Menu
 * Business will have a menu that showcases their food
