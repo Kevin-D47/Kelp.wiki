@@ -9,23 +9,37 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 * Logged in users are directed to their home feed where posts made by other users are shown.
 * Logged out users are directed to a splash page asking them to login again.
 
-## 2. Hosting on Heroku
-
-## 3. Businesses
+## 2. Businesses
 * All users can get all Business from the splash page.
 * Logged-in users can create Businesses.
 * Show a single Business's details on a page.
 * Logged-in users can edit their own Businesses.
 * Logged-in users can delete their own Businesses.
 
-## 4. Reviews
+## 3. Reviews
 * All users can get all Reviews for a Business on its details page.
 * Logged-in users can post Review.
 * Logged-in users can edit their own Reviews.
 * Logged-in users can delete their own Reviews.
 * All users can see how many total Reviews/Ratings are on a Business.
 
-## 5. Production README
+# 4. Type 
+* Businesses will have types such as delivery, takeout, or dine-in
+* All users will be able to filter or search by business type
+* Logged-in users can specify what type of business they are upon creating a new business
+* Logged-in users can edit the type of business they own
+* Logged-in users can delete the type of business they own
+
+# 5. Menu
+* Business will have there own menu of food items
+* All users will be able to see all menu items for a specific business
+* Logged-in users can create menu items for their business
+* Logged-in users can edit menu items for their business
+* Logged-in users can delete menu items for their business
+
+## 5. Hosting on Heroku
+
+## 6. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -36,11 +50,12 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 # Bonus Features
 
 ## Search Bar
-* All users can utilize the search bar to get/search by Business title or username.
+* All users can utilize the search bar to get/search by Business title, username, and type.
 * every time the user inputs letters it will update the Businesses that they're searching for.
 
-## Filter by Type
-* All users can utilize the search bar or the filter selection menu to get/search by Business type.
+## Follow
+* Logged-in users will be able to follow their favorite businesses.
+* Logged-in users can see what businesses they follow on their profile page.
 
 
 # Future Features
@@ -48,5 +63,3 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 ## Maps
 * Businesses will be able to show their location on Google Maps
 
-## Menu
-* Business will have a menu that showcases their food
