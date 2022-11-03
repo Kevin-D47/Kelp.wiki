@@ -43,15 +43,6 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 * Logged-in users can edit menu items for their business
 * Logged-in users can delete menu items for their business
 
-## 7. Hosting on Heroku
-
-## 8. Production README
-* Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-
 
 # Bonus Features
 
