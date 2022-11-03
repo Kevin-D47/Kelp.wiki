@@ -18,7 +18,7 @@
   reviews: {
     business: {
       [reviewId]: {
-        id, businessId, userId, review, stars,   
+        id, businessId, userId, review, stars, created_at, updated_at
         User: { id, firstName, lastName, profileImageUrl },
       },
     },
