@@ -23,23 +23,29 @@ Kelp, a crowd-sourced local business review and social networking site, where us
 * Logged-in users can delete their own Reviews.
 * All users can see how many total Reviews/Ratings are on a Business.
 
-## 4. Type 
+## 4. Images
+* All users can get all Images for a Business on its details page.
+* Logged-in users can post a Image.
+* Logged-in users can delete their own Images.
+* All users can see how many total Images are on a Business.
+
+## 5. Type 
 * Businesses will have types such as delivery, takeout, or dine-in
 * All users will be able to filter or search by business type
 * Logged-in users can specify what type of business they are upon creating a new business
 * Logged-in users can edit the type of business they own
 * Logged-in users can delete the type of business they own
 
-## 5. Menu
+## 6. Menu
 * Business will have there own menu of food items
 * All users will be able to see all menu items for a specific business
 * Logged-in users can create menu items for their business
 * Logged-in users can edit menu items for their business
 * Logged-in users can delete menu items for their business
 
-## 5. Hosting on Heroku
+## 7. Hosting on Heroku
 
-## 6. Production README
+## 8. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
