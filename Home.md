@@ -68,6 +68,12 @@ DATABASE_URL=sqlite:///dev.db
 
 ## Features To Add
 
+### Images (not yet implemented)
+* All users can get all Images for a Business on its details page.
+* Logged-in users can post a Image.
+* Logged-in users can delete their own Images.
+* All users can see how many total Images are on a Business.
+
 ### Type (not yet implemented)
 * Businesses will have types such as delivery, takeout, or dine-in
 * All users will be able to filter or search by business type
