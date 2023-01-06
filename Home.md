@@ -2,7 +2,7 @@
 
 Kelp is a clone of Yelp that is a crowd-sourced local business review and social networking site. Users can browse business to find what they are looking for along with reviewing those businesses they have visited. Users themselves if they have one also have the option of managing their own businesses on the site.
 
-Link to test out website: https://kelp-app-aa.herokuapp.com/
+Link to test out website: https://kelp-app.onrender.com/
 
 <br>
 
